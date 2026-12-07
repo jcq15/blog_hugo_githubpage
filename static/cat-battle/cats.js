@@ -65,10 +65,10 @@
       tail('M49.7 37.5q-1.4 14.1-18 13.5-8.1.2-14.9-4.2','#9b735b',5.8,line('m19.4 44.8-2.5 4.2m8-1.4-1.2 4.8','#705541',2.3))
   ];
   const animated = `<style>
-    @keyframes nekoInkBlink {0%,43%,46%,100%{transform:scaleY(1)}44.5%{transform:scaleY(.14)}}
-    @keyframes nekoInkTail {0%,78%,100%{transform:rotate(0)}88%{transform:rotate(-2.8deg)}94%{transform:rotate(1.4deg)}}
-    .nekosk-eyes{transform-box:fill-box;transform-origin:center;animation:nekoInkBlink 6.7s infinite}
-    .nekosk-tail{transform-box:fill-box;transform-origin:30% 85%;animation:nekoInkTail 5.8s ease-in-out infinite}
+    @keyframes nekoInkBlink {0%,41%,48%,100%{transform:scaleY(1)}44%,45%{transform:scaleY(.07)}}
+    @keyframes nekoInkTail {0%,66%,100%{transform:rotate(0)}76%{transform:rotate(-5.2deg)}86%{transform:rotate(3.1deg)}94%{transform:rotate(-1.3deg)}}
+    .nekosk-eyes{transform-box:fill-box;transform-origin:center;animation:nekoInkBlink 4.6s infinite}
+    .nekosk-tail{transform-box:fill-box;transform-origin:30% 85%;animation:nekoInkTail 4.1s ease-in-out infinite}
     @media(prefers-reduced-motion:reduce){.nekosk-eyes,.nekosk-tail{animation:none}}
     </style>`;
   globalThis.catIcon = (index=1) => {

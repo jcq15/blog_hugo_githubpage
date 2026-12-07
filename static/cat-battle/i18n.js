@@ -14,7 +14,7 @@ const I18n=(()=>{
   "已通关": "Solved",
   "已开始": "In progress",
   "未开始": "Unplayed",
-  "猫独棋盘": "Cat Battle board",
+  "双猫阵棋盘": "Cat Battle board",
   "点一下画 ×，再点放猫": "Tap to cross out. Tap again for a cat.",
   "滑动可连续排除": "Drag to cross out several cells",
   "↶ 撤销": "↶ Undo",
@@ -60,13 +60,27 @@ const I18n=(()=>{
   "叫声来自 Dan Crosby 录下的家猫 Silas。": "Silas the cat, recorded by Dan Crosby. ",
   "录音原档": "Original recording",
   "语言": "Language",
-  "猫独": "Cat Battle",
+  "双猫阵": "Cat Battle",
   "设置": "Settings",
   "关闭": "Close",
   "每行、每列、每个粗线分区各放两只猫。": "Place two cats in every row, column and outlined region.",
   "猫不能相邻，斜角也不行。": "Cats cannot touch, even diagonally.",
   "点格子切换": "Tap to cycle",
   "空白 → × → 猫 → 空白": "Blank → × → Cat → Blank",
+  "每行、每列、每区两只猫。猫与猫不能挨着。": "Two cats in every row, column and region. Keep them apart.",
+  "斜角也不行。": "Even at the corners.",
+  "开始游戏": "Play",
+  "继续": "Continue",
+  "撤销": "Undo",
+  "重做": "Redo",
+  "难度": "Difficulty",
+  "更多": "More",
+  "返回首页": "Back to home",
+  "返回关卡册": "Back to puzzle book",
+  "关于": "About",
+  "作者": "Author",
+  "作者信息待补充": "Author details to come",
+  "一款给每行、每列和每个分区安置两只猫的逻辑游戏。": "A logic puzzle about finding room for two cats in every row, column and region.",
   "下一关": "Next puzzle"
 }}};
  Object.assign(locales.en.strings,guideEnglish,{
@@ -81,7 +95,7 @@ const I18n=(()=>{
   '共同邻格':'Every legal pair puts a cat next to each square being crossed out.',
   '邻线配对':'Discard pairs that leave no legal pair in the neighbouring line. The remaining pairs agree on these squares.'
  });
- const lang=Object.hasOwn(locales,GameStore.prefs.lang)?GameStore.prefs.lang:(navigator.language.startsWith('en')?'en':'zh-CN');
- const t=key=>locales[lang].strings[key]??key;
- return {lang,locales,t,hint:step=>lang==='zh-CN'?step.rule+'。'+step.reason:t(step.rule)};
+ const language=()=>Object.hasOwn(locales,GameStore.prefs.lang)?GameStore.prefs.lang:(navigator.language.startsWith('en')?'en':'zh-CN');
+ const t=key=>locales[language()].strings[key]??key;
+ return {get lang(){return language()},locales,t,hint:step=>language()==='zh-CN'?step.rule+'。'+step.reason:t(step.rule)};
 })();

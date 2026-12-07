@@ -1,5 +1,39 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f5ed"><title>猫独 · Cat Battle</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="sketchbook.css"></head>
-<body><header><a href="#levels" class="logo"><span id="logo"></span><small>CAT BATTLE</small></a><nav><a href="#levels">关卡册</a><button id="config">设置</button><select id="language" aria-label="语言 / Language"></select></nav></header>
-<main id="main"></main><dialog id="panel"><button class="close" aria-label="关闭">×</button><div id="sheet"></div></dialog>
-<script src="cats.js"></script><script src="battle.js"></script><script src="battle-levels.js"></script><script src="guide.js"></script><script src="store.js"></script><script src="i18n.js"></script><script src="app.js"></script></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#34232e">
+  <title>双猫阵 · Cat Battle</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="sketchbook.css">
+</head>
+<body>
+  <header class="appbar">
+    <a class="logo" id="view-back" href="#home"><span id="logo"></span><span id="brand">双猫阵</span></a>
+    <div class="bar-title"><strong id="bar-title"></strong><small id="bar-meta"></small></div>
+    <button class="overflow-toggle" id="menu-toggle" aria-expanded="false" aria-controls="overflow"></button>
+    <nav id="overflow" class="overflow" hidden>
+      <a href="#levels" id="catalog-link"></a>
+      <button id="rules"></button>
+      <button id="guide"></button>
+      <button id="again" data-board-only></button>
+      <button id="config"></button>
+      <button id="about"></button>
+      <label class="language-row"><span id="language-label">中文 / English</span><select id="language" aria-label="语言 / Language"></select></label>
+    </nav>
+  </header>
+  <main id="main"></main>
+  <dialog id="panel" aria-labelledby="sheet-title">
+    <button class="close" aria-label="关闭"></button><div id="sheet"></div>
+  </dialog>
+  <script src="cats.js"></script>
+  <script src="battle.js"></script>
+  <script src="battle-levels.js"></script>
+  <script src="guide.js"></script>
+  <script src="platform.js"></script>
+  <script src="store.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
