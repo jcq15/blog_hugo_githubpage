@@ -1,0 +1,7 @@
+Meow.ogg — Silas, a domestic cat, recorded by Dan Crosby (Dcrosby), 2006.
+Original source: https://commons.wikimedia.org/wiki/File:Meow.ogg
+License for this recording: Creative Commons Attribution-ShareAlike 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+Distributed as silas.ogg. The audio bytes are unchanged. Playback volume is adjusted by the game.
+
+The optional MP3 playback copy was transcoded from the same recording and is provided under the same license.

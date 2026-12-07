@@ -1,0 +1,86 @@
+:root {
+  --ink:#302e28; --green:#374e46; --line:#c6c3b7; --paper:#f4f5f3;
+  --card:var(--paper); --accent:#974730; color:var(--ink); background:var(--paper);
+}
+body {font-family:system-ui,"Microsoft YaHei",sans-serif}
+header,main {max-width:1008px}
+header {border-bottom:2px solid var(--ink)}
+nav button,nav a,.links button {background:none;border:0;border-radius:0}
+.logo,h1,h2,h3,.ticket b {font-family:"Songti SC","Noto Serif CJK SC",SimSun,serif}
+.logo {font-size:31px;gap:8px}
+.logo small {align-self:flex-end;margin-bottom:7px;color:var(--accent);font:700 12px Georgia,serif;letter-spacing:.1em}
+h1 {font-size:clamp(34px,5vw,60px);line-height:1.12}
+.layout {grid-template-columns:minmax(0,600px) minmax(190px,1fr);gap:clamp(24px,5vw,64px)}
+.heading {margin:0 0 14px;align-items:end}
+.meta,.score,.ticket small {font-variant-numeric:tabular-nums}
+.score {font-family:inherit;font-size:15px}
+#wrap {border-color:#514e44;border-radius:0}
+.cell:hover {box-shadow:inset 0 0 0 2px #302e2866}
+.cell:focus-visible {outline-offset:-3px;z-index:1}
+.cell svg {width:92%;height:92%}
+.tapkey {font-size:12px;color:#58594f}
+button,.primary,.links a {border-radius:2px}
+.primary,.toolbar .primary {background:var(--accent);color:white;border-color:var(--accent)}
+.toolbar {gap:0;border-block:1px solid var(--ink)}
+.toolbar button {border:0;background:none}
+.toolbar button+button {border-left:1px solid var(--line);border-radius:0}
+.autoRow {background:none;border-radius:0;padding-inline:0}
+aside {border:0;border-top:1px solid var(--ink);border-radius:0;background:transparent;margin-top:8px}
+.asidebody {padding:15px 0}
+.asidebody h2 {font-size:24px}
+.asidebody p {line-height:1.9;color:#45463f}
+.links {gap:16px}
+.links button {padding-inline:0;text-decoration:underline;text-underline-offset:4px}
+#hintbox:not(:empty) {background:#e8e5d8;border-left:3px solid var(--accent);border-radius:0}
+.bookhero {background:none;border:0;border-bottom:2px solid var(--ink);border-radius:0}
+.bookhero>div:first-child {padding:6px 0 20px}
+.bookhero .art {background:none;width:48%}
+.bookhero p {color:#57594e;margin:10px 0 18px}
+.filters {gap:18px;margin:8px 0}
+.filters button {background:none;border:0;border-bottom:2px solid transparent;border-radius:0;padding:5px 1px}
+.filters .chosen {color:var(--accent);border-color:currentColor}
+.levels {grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+.ticket {grid-template-columns:46px 1fr;gap:2px 12px;align-items:center;padding:14px 0;border:0;border-top:1px solid var(--line);border-radius:0;background:none}
+.ticket canvas {grid-row:1 / 4;width:46px;height:46px;border:1px solid #555247;image-rendering:pixelated}
+.ticket b {font-size:20px}.ticket span,.ticket small {font-size:12px}
+dialog {border-radius:3px;background:var(--paper)}
+.skins button {background:transparent}
+.skins button[aria-pressed=true] {border-color:var(--accent);background:#eee1d4}
+.credit {font-size:13px}.credit a {text-decoration:underline}
+@media(max-width:700px) {
+  .layout {grid-template-columns:minmax(0,1fr);gap:14px}
+  header {padding-block:4px}.logo {font-size:24px}.logo svg {width:32px}
+  h1 {font-size:34px}.heading {margin-bottom:9px}.meta {font-size:12px}
+  aside {margin-top:0;border-top-width:1px}.asidebody {padding:12px 0}
+  .bookhero .art {width:46%}.filters {gap:12px}
+  .levels {grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+  .ticket {grid-template-columns:36px 1fr;column-gap:8px}.ticket canvas {width:36px;height:36px}
+}
+
+button, a, summary, select { touch-action: manipulation; }
+.cell { touch-action: none; }
+
+.toolbar {grid-template-columns:repeat(2,minmax(0,1fr))}
+#language {font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:2px;min-height:44px;padding-inline:8px}
+#language:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+html[lang="en"] .logo small {display:none}
+.tech-guide ol {padding-inline-start:1.4rem}
+.tech-guide li {margin-block:.6rem}
+@media(max-width:500px) {
+  header {flex-wrap:wrap;gap:0 12px}
+  nav {gap:10px}
+  nav button {padding-inline:4px}
+  header .logo small {display:none}
+}
+
+.quick-rules {
+  display:flex; align-items:center; justify-content:space-between; gap:8px 16px;
+  margin-block:0 12px; padding:10px 12px;
+  background:#eaece3; border-inline-start:3px solid var(--green);
+  font-size:15px; line-height:1.55;
+}
+.quick-tap {margin-top:4px; color:#494c40}
+#rules {flex:none; padding-inline:12px; background:var(--paper)}
+@media(max-width:480px) {
+  .quick-rules {display:grid; justify-items:start}
+}
