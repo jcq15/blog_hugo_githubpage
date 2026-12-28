@@ -3,7 +3,7 @@ githubCommentIssue: 22
 hiddenCommentIds: [6873479491, 6997210192]
 title: "人类基本科学素养与常识（草案）"
 date: 2026-11-06T11:50:56.744239+00:00
-draft: false
+draft: true
 actualPublished: 2026-11-06T20:49:37+08:00
 slug: "basic-scientific-literacy"
 description: "一份关于科学方法、基础学科、医学健康、信息技术与生活常识的基本素养草案，列明应掌握的知识及理解程度。"
